@@ -37,3 +37,7 @@ Por capas, cada una pedida a la IA con el mismo formato de prompt: **ROL, OBJETI
 3. Botón auxiliar con pila de tarjetas.
 4. Ayer y mañana.
 5. Instalable (PWA).
+
+## Cómo instalar
+
+...
